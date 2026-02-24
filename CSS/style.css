@@ -1,0 +1,652 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --blue: #0c71c3;
+  --white: #f1f1f1;
+  --black: #333;
+  --light-color: #666;
+  --border: .1rem solid rgba(0, 0, 0, .1);
+  --box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none !important;
+  text-transform: capitalize;
+}
+
+*::-webkit-scrollbar {
+  width: 1rem;
+  height: 0.5rem;
+}
+
+*::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--blue);
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6.5rem;
+}
+
+section {
+  padding: 7rem 2rem;
+}
+
+header .row>* {
+  width: auto !important;
+  max-width: none !important;
+}
+
+.header {
+  padding: 15px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+  text-decoration: none;
+}
+
+.logo img {
+  height: 50px;
+  /* adjust if needed */
+  width: auto;
+  object-fit: contain;
+}
+
+.logo span {
+  color: #0d6efd;
+  /* blue dental theme */
+}
+
+
+.heading {
+  text-align: center;
+  font-size: 4rem;
+  color: var(--black);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.link-btn {
+  display: inline-block;
+  padding: 1rem 3rem;
+  background-color: var(--blue);
+  color: var(--white);
+  font-size: 1.7rem;
+  border-radius: .5rem;
+  cursor: pointer;
+  box-shadow: var(--box-shadow);
+}
+
+.link-btn:hover {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+.header {
+  padding: 2rem;
+  border-bottom: var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header.active {
+  background-color: var(--white);
+  box-shadow: var(--box-shadow);
+  border: 0;
+}
+
+.header .logo {
+  color: var(--black);
+  font-size: 2.5rem;
+}
+
+.header .logo span {
+  color: var(--blue);
+}
+
+.header .nav a {
+  margin: 0 1rem;
+  font-size: 1.7rem;
+  color: var(--black);
+}
+
+.header .nav a:hover {
+  color: var(--blue);
+}
+
+#menu-btn {
+  font-size: 3rem;
+  cursor: pointer;
+  color: var(--black);
+  display: none;
+}
+
+.home {
+  background: url(../assets/clinic-home-img.png) no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.home .content {
+  width: 50rem;
+  padding: 2rem;
+}
+
+.home .content h3 {
+  font-size: 4rem;
+  text-transform: uppercase;
+  color: var(--black)
+}
+
+.home .content p {
+  line-height: 2;
+  font-size: 1.5rem;
+  color: var(--light-color);
+  padding: 1rem 0;
+}
+
+.about .row {
+  min-height: 60vh;
+}
+
+.about .content span {
+  /* display: inline-block; */
+  font-size: 2rem;
+  color: var(--blue);
+  /* margin-bottom: 0.5rem; */
+}
+
+.about .content h3 {
+  font-size: 3rem;
+  color: var(--black);
+  margin-top: 1rem;
+}
+
+.about .content p {
+  line-height: 2;
+  font-size: 1.5rem;
+  color: var(--light-color);
+  line-height: 2;
+  padding: 1rem 0;
+}
+
+.about img {
+  /* margin: 5rem 20rem 5rem 0;  */
+  padding-right: 6rem;
+  width: 30rem;
+  height: 50rem;
+  border-radius: .5rem;
+}
+
+.services .box {
+  width: 30rem;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: var(--box-shadow);
+  text-align: center;
+  margin-bottom: 4rem;
+  background-color: var(--white);
+  transition: all .2s ease;
+}
+
+.services .heading {
+  font-size: 4rem;
+  color: var(--black);
+  margin-top: -3rem;
+  padding-bottom: 3rem;
+  font-weight: 600;
+}
+
+
+.box img {
+  width: 60%;
+  height: 10rem;
+  margin-bottom: 2rem;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.services .box h3 {
+  font-size: 2rem;
+  color: var(--blue);
+  padding: 1rem 0;
+}
+
+.services .box p {
+  line-height: 2;
+  font-size: 1rem;
+  color: var(--light-color);
+}
+
+.services {
+  background-color: rgba(104, 102, 102, 0.174);
+
+}
+
+.services .box:hover {
+  /* background-color: var(--blue); */
+  transform: scale(1.05);
+  box-shadow: 20px 10rem 20rem rgba(6, 5, 5, 0.2);
+}
+
+.services .box-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Doctor section */
+.doctors-section {
+  padding: 10rem 0 10rem 0;
+  text-align: center;
+}
+
+.doctors-section h1 {
+  font-size: 4rem;
+  color: var(--black);
+  padding: 0rem 0 5rem 0;
+  font-weight: 600;
+
+}
+
+.doctors-section h3 {
+  margin-bottom: 20px;
+  color: var(--blue)
+}
+
+.doctors-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.doctor-card {
+  background-color: var(--white);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.doctor-card:hover {
+  transform: scale(1.05);
+  box-shadow: 20px 10rem 20rem rgba(6, 5, 5, 0.2);
+}
+
+.doctor-card img {
+  width: 100px;
+  height: 5px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.doctor-card h3 {
+  margin: 10px 0 5px;
+  color: var(--blue);
+}
+
+.doctor-card p {
+  margin: 0;
+  color: var(--light-color);
+  font-size: 15px;
+}
+
+
+/* ==============================
+   Dental Contact Section
+================================ */
+
+.contact {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #d7dbde, #f9fbfd);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Heading */
+
+/* .contact .heading {
+  text-align: center;
+  font-size: 2.3rem;
+  color: #1e88e5;
+  margin-bottom: 30px;
+  font-weight: 700;
+} */
+
+/* Form Card */
+
+.contact form {
+  background: #ffffff;
+  width: 100vh;
+  max-width: 520px;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Labels */
+
+.contact label {
+  display: block;
+  margin-top: 16px;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+/* Inputs */
+
+.contact .box {
+  width: 100%;
+  padding: 13px 15px;
+  margin-top: 6px;
+  border-radius: 10px;
+  border: 1px solid #dcdcdc;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  background: #fafafa;
+}
+
+.contact .box:focus {
+  border-color: #1e88e5;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(30, 136, 229, .15);
+}
+
+/* Textarea */
+
+.contact textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+/* Button */
+
+.contact .btn {
+  margin-top: 28px;
+  width: 100%;
+  padding: 14px;
+  border-radius: 40px;
+  border: none;
+  background: linear-gradient(135deg, #42a5f5, var(--blue));
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  letter-spacing: .5px;
+}
+
+.contact .btn:hover {
+  background: linear-gradient(135deg, #1565c0, #1e88e5);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(30, 136, 229, .25);
+}
+
+/* ==============================
+   Responsive
+================================ */
+
+@media (max-width: 768px) {
+
+  .contact {
+    padding: 60px 15px;
+  }
+
+  .contact form {
+    padding: 28px;
+  }
+
+  .contact .heading {
+    font-size: 1.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .contact form {
+    padding: 22px;
+  }
+
+  .contact .heading {
+    font-size: 1.7rem;
+  }
+
+  .header .logo {
+  color: var(--black);
+  font-size: 1.5rem;
+}
+
+  .contact form {
+    background: #ffffff;
+    width: 100%;
+    /* max-width: 520px; */
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  }
+}
+
+
+.footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: var(--white);
+  border-top: var(--border);
+}
+
+.footer .box-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer .box-container .box {
+  text-align: center;
+  /* padding: 1rem; */
+}
+
+.footer .box-container .box i {
+  height: 5rem;
+  width: 5rem;
+  border-radius: 50%;
+  background-color: var(--blue);
+  font-size: 2rem;
+  line-height: 5rem;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+
+.footer .box-container .box h3 {
+  font-size: 2rem;
+  color: var(--black);
+  margin: 2rem 0;
+}
+
+.footer .box-container .box p {
+  font-size: 1.5rem;
+  color: var(--light-color);
+  text-transform: none;
+  /* line-height: 2; */
+}
+
+.footer .credit {
+  text-align: center;
+  border-top: var(--border);
+  padding-top: 2rem;
+  margin-top: 2rem;
+  font-size: 1.5rem;
+  color: var(--light-color);
+  /* padding-bottom: ; */
+}
+
+.footer .credit span {
+  color: var(--blue);
+}
+
+.footer .box i:hover {
+  background-color: grey;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* media queries */
+
+@media (max-width:991px) {
+
+  html {
+    font-size: 55%;
+  }
+
+  .header .link-btn {
+    display: none;
+  }
+
+}
+
+/* section{
+  padding: 5rem 2rem;
+} */
+
+
+@media (max-width:768px) {
+
+
+  section {
+    padding: 3rem 1rem;
+  }
+
+  #menu-btn {
+    display: inline-block;
+    transition: .2s linear;
+  }
+
+  #menu-btn.fa-times {
+    transform: rotate(180deg);
+  }
+
+  .header .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--white);
+    border-bottom: var(--border);
+    border-top: var(--border);
+    padding: 1rem 0;
+    text-align: center;
+    flex-flow: column;
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    transition: .2s linear;
+  }
+
+  .header .nav.active {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .header .nav a {
+    margin: 1rem 0;
+    font-size: 2rem;
+  }
+
+  .home {
+    background-position: left;
+  }
+
+  /* .home{
+    background: url(../assets/clinic-home-img.png) no-repeat;
+    background-size: cover;
+    background-position: left;
+  } */
+
+  .home .content {
+    width: auto;
+    text-align: center;
+  }
+
+  .about img {
+    margin: 2rem auto;
+    padding: 0;
+    width: 40rem;
+    height: 30rem;
+    display: block;
+  }
+
+  .about {
+    text-align: center;
+  }
+
+  .services .box {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+
+  .footer .box-container .box {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+
+}
+
+
+@media (max-width:450px) {
+
+  html {
+    font-size: 55%;
+  }
+
+  .home .content h3 {
+    font-size: 3rem;
+  }
+
+  .heading {
+    font-size: 3rem;
+  }
+
+}
